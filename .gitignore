@@ -1,4 +1,9 @@
-
+node_modules/
+.env
+.env.*
+*.log
+cd .ssh
+cd .ssh.pub
 node_modules/
 deb
 echo
